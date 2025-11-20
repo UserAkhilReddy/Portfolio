@@ -1,0 +1,283 @@
+/* ============================
+   GLOBAL RESET + BASE
+   ============================ */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: #f3f5f7;
+  color: #222;
+}
+
+main {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+/* ============================
+   BASIC DETAILS
+   ============================ */
+#basic-details {
+  list-style: none;
+  text-align: center;
+  margin-bottom: 45px;
+  padding: 20px 0;
+}
+
+#basic-details h1 {
+  font-size: 2.6rem;
+  font-weight: 700;
+  color: #111;
+  margin-bottom: 8px;
+  letter-spacing: 1px;
+}
+
+#basic-details h2 {
+  font-size: 1.2rem;
+  font-weight: 400;
+  color: #555;
+}
+/* ============================
+   CONTACT ROW (HORIZONTAL)
+   ============================ */
+#contact-row {
+  margin-top: 14px;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;   /* keeps it clean on mobile */
+  gap: 28px;
+  font-size: 1rem;
+  color: #444;
+}
+
+#contact-row span {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  white-space: nowrap; /* keeps items in one line */
+}
+
+#contact-row span:hover {
+  color: #007bff;
+  cursor: default;
+  transition: 0.2s ease;
+}
+
+/* ============================
+   EDUCATION SECTION
+   ============================ */
+
+#education-box {
+  background: white;
+  padding: 32px;
+  margin: 45px 0;
+  border-radius: 16px;
+  box-shadow:
+    0 4px 12px rgba(0,0,0,0.06),
+    0 10px 24px rgba(0,0,0,0.08);
+}
+
+#education-box h1 {
+  font-size: 1.9rem;
+  margin-bottom: 20px;
+  color: #1a1a1a;
+  border-left: 5px solid #007bff;
+  padding-left: 14px;
+}
+
+.edu-entry h3 {
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: #222;
+  margin-bottom: 8px;
+}
+
+.edu-school {
+  font-size: 1rem;
+  color: #555;
+  margin-bottom: 4px;
+}
+
+.edu-year {
+  font-size: 0.95rem;
+  color: #777;
+  margin-bottom: 6px;
+}
+
+.edu-gpa {
+  font-size: 1rem;
+  color: #333;
+  font-weight: 500;
+}
+
+
+/* ============================
+   PROFESSIONAL SUMMARY
+   ============================ */
+#professional-summary {
+  background: white;
+  padding: 28px 32px;
+  margin: 35px 0;
+  border-radius: 14px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+  transition: 0.25s ease;
+}
+
+#professional-summary:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.12);
+}
+
+#professional-summary h1 {
+  font-size: 1.9rem;
+  margin-bottom: 18px;
+  color: #1a1a1a;
+  border-left: 5px solid #007bff;
+  padding-left: 14px;
+}
+
+#professional-summary p {
+  font-size: 1.03rem;
+  line-height: 1.7;
+  color: #333;
+  text-align: justify;
+}
+
+/* ============================
+   TECHNICAL SKILLS
+   ============================ */
+#tech-skills {
+  background: white;
+  padding: 32px;
+  margin: 35px 0;
+  border-radius: 16px;
+  box-shadow:
+    0 4px 10px rgba(0, 0, 0, 0.04),
+    0 8px 24px rgba(0, 0, 0, 0.06);
+  transition: 0.25s ease;
+}
+
+#tech-skills:hover {
+  transform: translateY(-3px);
+  box-shadow:
+    0 6px 14px rgba(0, 0, 0, 0.05),
+    0 12px 32px rgba(0, 0, 0, 0.10);
+}
+
+#tech-skills h1 {
+  font-size: 1.9rem;
+  font-weight: 600;
+  margin-bottom: 20px;
+  color: #222;
+  border-left: 5px solid #007bff;
+  padding-left: 14px;
+}
+
+#tech-skills p {
+  font-size: 1.03rem;
+  line-height: 1.7;
+  color: #333;
+  text-align: justify;
+}
+
+#tech-skills strong {
+  color: #000;
+  font-weight: 600;
+}
+
+/* ============================
+   EXPERIENCE MAIN BOX
+   ============================ */
+#experience-box {
+  background: white;
+  padding: 35px;
+  margin-top: 40px;
+  border-radius: 16px;
+  box-shadow:
+    0 4px 12px rgba(0, 0, 0, 0.06),
+    0 10px 24px rgba(0, 0, 0, 0.08);
+}
+
+#experience-box h1 {
+  font-size: 1.9rem;
+  margin-bottom: 25px;
+  color: #1a1a1a;
+  border-left: 5px solid #007bff;
+  padding-left: 14px;
+}
+
+/* ============================
+   EACH EXPERIENCE ENTRY
+   ============================ */
+.experience-entry {
+  margin-bottom: 40px;
+}
+
+.experience-entry:last-child {
+  margin-bottom: 0;
+}
+
+/* ============================
+   POSITION ITEM (inside experience box)
+   ============================ */
+.position-item img {
+  width: 75px;
+  margin-bottom: 12px;
+}
+
+.position-item h3 {
+  font-size: 1.4rem;
+  margin-bottom: 6px;
+  font-weight: 600;
+  color: #222;
+}
+
+.position-item .exp-date {
+  font-weight: 500;
+  color: #666;
+  margin-bottom: 12px;
+  font-size: 1rem;
+}
+
+.position-item .exp-details {
+  font-size: 1rem;
+  line-height: 1.65;
+  color: #333;
+  white-space: pre-line;
+  text-align: justify;
+}
+
+/* ============================
+   RESPONSIVE DESIGN
+   ============================ */
+@media (max-width: 600px) {
+  main {
+    padding: 12px;
+  }
+
+  #basic-details h1 {
+    font-size: 2.1rem;
+  }
+
+  #experience-box,
+  #tech-skills,
+  #professional-summary {
+    padding: 24px;
+  }
+
+  .position-item img {
+    width: 60px;
+  }
+
+  #experience-box h1,
+  #tech-skills h1,
+  #professional-summary h1 {
+    font-size: 1.6rem;
+  }
+
+}

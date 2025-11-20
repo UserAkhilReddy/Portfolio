@@ -6,7 +6,7 @@ function BasicDetails() {
   return (
     <li id="basic-details">
       <h1>Akhil Reddy Vemireddy</h1>
-      <h2>Software Developer</h2>
+      <h2>Software Engineer</h2>
 
       <div id="contact-row">
         <span>📍 Irving, TX</span>
